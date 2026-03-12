@@ -50,7 +50,7 @@ SQLAlchemy==2.0.42
 streamlit==1.52.2
 tenacity==9.1.2
 toml==0.10.2
-tornado==6.5.4
+tornado==6.5.5
 typing-inspection==0.4.1
 typing_extensions==4.14.1
 tzdata==2025.3
