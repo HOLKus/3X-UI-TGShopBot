@@ -15,7 +15,7 @@ coloredlogs==15.0.1
 colorlog==6.9.0
 frozenlist==1.7.0
 gitdb==4.0.12
-GitPython==3.1.46
+GitPython==3.1.47
 greenlet==3.2.4
 humanfriendly==10.0
 idna==3.10
